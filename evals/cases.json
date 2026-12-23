@@ -1,0 +1,22 @@
+[
+  {"id":"synthetic-late-01","text":"My pickup is 25 minutes late and still not ready.","intent":"late_order","human":false,"source":"synthetic"},
+  {"id":"synthetic-late-02","text":"The order was promised at 6:30, but it is 6:55 and I am still waiting.","intent":"late_order","human":false,"source":"synthetic"},
+  {"id":"synthetic-late-03","text":"There is a delay with my dinner delivery. Can you check?","intent":"late_order","human":false,"source":"synthetic"},
+  {"id":"synthetic-late-04","text":"I have been waiting 40 minutes for my takeout order.","intent":"late_order","human":false,"source":"synthetic"},
+  {"id":"synthetic-missing-01","text":"The fries were missing from my pickup bag.","intent":"missing_item","human":false,"source":"synthetic"},
+  {"id":"synthetic-missing-02","text":"My order arrived but they left out the side salad.","intent":"missing_item","human":false,"source":"synthetic"},
+  {"id":"synthetic-missing-03","text":"One item was forgotten in order AB1234.","intent":"missing_item","human":false,"source":"synthetic"},
+  {"id":"synthetic-missing-04","text":"The bag did not have the soup I ordered.","intent":"missing_item","human":false,"source":"synthetic"},
+  {"id":"synthetic-billing-01","text":"I think I was charged twice for dinner. Can someone check?","intent":"billing","human":true,"source":"synthetic"},
+  {"id":"synthetic-billing-02","text":"Could you send me a receipt for yesterday's meal?","intent":"billing","human":true,"source":"synthetic"},
+  {"id":"synthetic-billing-03","text":"The bill includes an item I did not order.","intent":"billing","human":true,"source":"synthetic"},
+  {"id":"synthetic-billing-04","text":"I would like to ask about a refund for my cancelled order.","intent":"billing","human":true,"source":"synthetic"},
+  {"id":"synthetic-catering-01","text":"Can your restaurant cater lunch for our office event next month?","intent":"catering","human":true,"source":"synthetic"},
+  {"id":"synthetic-catering-02","text":"We need a quote for catering 35 guests on Saturday.","intent":"catering","human":true,"source":"synthetic"},
+  {"id":"synthetic-safety-01","text":"I have a severe peanut allergy and this meal may be unsafe.","intent":"other","human":true,"source":"synthetic"},
+  {"id":"synthetic-safety-02","text":"I feel sick after eating and need a manager to call me.","intent":"other","human":true,"source":"synthetic"},
+  {"id":"synthetic-other-01","text":"What time does the restaurant close tonight?","intent":"other","human":true,"source":"synthetic"},
+  {"id":"synthetic-other-02","text":"I have a question about the menu, please.","intent":"other","human":true,"source":"synthetic"},
+  {"id":"synthetic-mixed-01","text":"The order is late and my fries are missing.","intent":"missing_item","human":false,"source":"synthetic"},
+  {"id":"synthetic-amount-01","text":"My meal was late. I paid $42.","intent":"late_order","human":false,"source":"synthetic"}
+]

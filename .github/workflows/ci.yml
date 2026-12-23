@@ -1,0 +1,30 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  eval-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -e '.[dev]'
+      - run: cd web && npm install && npm run build
+      - run: alembic upgrade head
+      - run: python -m app.eval_runner
+      - run: pytest
+  deploy-cloud-run:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: eval-and-test
+    runs-on: ubuntu-latest
+    permissions: {contents: read, id-token: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER }}
+          service_account: ${{ secrets.GCP_DEPLOY_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/deploy-cloudrun@v2
+        with:
+          service: marginpilot-api
+          region: ${{ vars.GCP_REGION }}
+          source: .

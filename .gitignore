@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+.pytest_cache/
+*.egg-info/
+web/node_modules/
+web/dist/
+secrets/
+work/
+evals/real_cases.jsonl
+terraform.tfstate*
+*.tfstate.backup
